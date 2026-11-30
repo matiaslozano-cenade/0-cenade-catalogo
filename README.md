@@ -81,8 +81,8 @@ resuelve quien pinta. Así el catálogo no arrastra dependencias de UI.
 | Mardones (7) | `MARDONES` | 14 | 9 |
 | Demo (8) | `DEMO` | 5 | 5 |
 | ANAM (9) | `ANAM` | 3 | 3 |
-| Ecoriles (10) | `ECORILES` | 4 | 4 |
-| **Total** | | **114** | **103** |
+| Ecoriles (10) | `ECORILES` | 6 | 6 |
+| **Total** | | **116** | **105** |
 
 La diferencia entre ramas y pantallas son los nodos que agrupan, los que están por
 construirse (`estado: "pronto"`) y los `oculto: true`.
