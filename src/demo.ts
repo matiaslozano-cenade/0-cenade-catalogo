@@ -38,6 +38,14 @@ export const DEMO: Catalogo = {
       ],
     },
     {
+      slug: "ticketera",
+      titulo: "Mesa de solicitudes y emergencias",
+      descripcion: "Ticketera que centraliza solicitudes y emergencias de todas las sedes: SLA, escalamiento, protocolos e indicadores en vivo.",
+      url: "https://ticketera.demo.portalcenade.cl",
+      tipo: "app",
+      icono: "Ticket",
+    },
+    {
       slug: "pe2026",
       titulo: "Plan Estratégico 2026", descripcion: "Pilares, acciones y etapas con responsables y % de avance.",
       url: "https://pe2026.demo.portalcenade.cl",
