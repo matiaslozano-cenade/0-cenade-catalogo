@@ -38,6 +38,14 @@ export const DEMO: Catalogo = {
       ],
     },
     {
+      slug: "scada",
+      titulo: "Centro de control SCADA",
+      descripcion: "Monitoreo eléctrico en vivo, alarmas, mantenimiento, EERR por proyecto y turnos 24/7.",
+      url: "https://scada.demo.portalcenade.cl",
+      tipo: "app",
+      icono: "Activity",
+    },
+    {
       slug: "ticketera",
       titulo: "Mesa de solicitudes y emergencias",
       descripcion: "Ticketera que centraliza solicitudes y emergencias de todas las sedes: SLA, escalamiento, protocolos e indicadores en vivo.",
