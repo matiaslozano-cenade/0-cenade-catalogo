@@ -22,6 +22,22 @@ export const DEMO: Catalogo = {
       ],
     },
     {
+      slug: "erp",
+      titulo: "ERP Comercial",
+      descripcion:
+        "CRM sincronizado con Zoho e indicadores en vivo, junto a marketing consolidado: campañas, sitio web, SEO y redes, de la campaña a la venta.",
+      url: "https://erp.demo.portalcenade.cl",
+      principal: "Tablero en vivo",
+      tipo: "app",
+      icono: "HeartHandshake",
+      hijos: [
+        { slug: "erp-pipeline", titulo: "Pipeline", descripcion: "Oportunidades por etapa desde Zoho CRM.", url: "https://erp.demo.portalcenade.cl/#pipeline", tipo: "app", icono: "FolderKanban" },
+        { slug: "erp-campanas", titulo: "Campañas", descripcion: "Meta, Google y LinkedIn: inversión, leads, ventas y retorno.", url: "https://erp.demo.portalcenade.cl/#campanas", tipo: "tablero", icono: "Megaphone" },
+        { slug: "erp-web", titulo: "Sitio web", descripcion: "Tráfico, fuentes y páginas que generan leads.", url: "https://erp.demo.portalcenade.cl/#web", tipo: "tablero", icono: "Globe" },
+        { slug: "erp-seo", titulo: "SEO", descripcion: "Posiciones, palabras clave y salud técnica.", url: "https://erp.demo.portalcenade.cl/#seo", tipo: "tablero", icono: "TrendingUp" },
+      ],
+    },
+    {
       slug: "pe2026",
       titulo: "Plan Estratégico 2026", descripcion: "Pilares, acciones y etapas con responsables y % de avance.",
       url: "https://pe2026.demo.portalcenade.cl",
