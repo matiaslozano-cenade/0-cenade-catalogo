@@ -41,7 +41,6 @@ portal no reintroduce la parada intermedia que se sacó a propósito.
 | --- | --- | --- |
 | Productos en proceso | Tabla de seguimiento + 2 vistas | `url` + `principal: "Seguimiento de pedidos"` |
 | Planificación (Omamet) | Solo lista sus 4 programas | sin `url` |
-| Indicadores Financieros | Resumen + 4 vistas | `url` + `principal: "Resumen"` |
 | Tecnología (Despapeliza) | Solo lista sus paneles | sin `url` |
 
 ## Tres niveles, y no más

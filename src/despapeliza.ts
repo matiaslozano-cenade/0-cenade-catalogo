@@ -1,14 +1,12 @@
 import type { Catalogo } from "./index";
 
-const IND = "https://financieros.despapeliza.portalcenade.cl";
 const TEC = "https://tecnologia.despapeliza.portalcenade.cl";
 
 /**
  * Despapeliza — cliente 5.
  *
  * El primer nivel son áreas de la empresa y llevan `grupo: true`: ordenan la
- * vista pero no son permisos. La rama de lo que cuelga de Finanzas sigue
- * siendo `facturacion`, no `finanzas.facturacion`.
+ * vista pero no son permisos.
  */
 export const DESPAPELIZA: Catalogo = {
   cliente: "despapeliza",
@@ -29,67 +27,6 @@ export const DESPAPELIZA: Catalogo = {
           url: "https://pe2026.despapeliza.portalcenade.cl",
           tipo: "tablero",
           icono: "Target",
-        },
-      ],
-    },
-    {
-      slug: "finanzas",
-      titulo: "Finanzas",
-      descripcion: "Ingresos, egresos y facturación",
-      grupo: true,
-      icono: "Wallet",
-      hijos: [
-        {
-          slug: "indicadores",
-          titulo: "Indicadores Financieros",
-          descripcion:
-            "Ventas, egresos, cuentas por cobrar y pagar y flujo de caja, sincronizados a diario desde Chipax.",
-          url: IND,
-          principal: "Resumen",
-          tipo: "tablero",
-          icono: "BarChart3",
-          hijos: [
-            { slug: "ventas", titulo: "Ingresos", descripcion: "Facturado del año contra la meta y el año anterior, ingresos netos del mes y por cobrar.", url: `${IND}/ventas`, tipo: "tablero", icono: "TrendingUp" },
-            { slug: "egresos", titulo: "Egresos", descripcion: "Egresos mensuales por tipo, distribución del mes, por pagar por antigüedad y principales proveedores.", url: `${IND}/egresos`, tipo: "tablero", icono: "Receipt" },
-            { slug: "flujo-caja", titulo: "Flujo de Caja", descripcion: "Abonos y cargos mensuales con flujo neto, saldos por cuenta y % conciliado.", url: `${IND}/flujo-caja`, tipo: "tablero", icono: "Wallet" },
-            { slug: "detalle", titulo: "Detalle de Facturas", descripcion: "Listados de facturas de venta, proyección de cobros, facturas por pagar y costos por categoría.", url: `${IND}/detalle`, tipo: "tablero", icono: "FileText" },
-            {
-              slug: "chipax",
-              titulo: "Gestión de Chipax",
-              descripcion:
-                "Sube las cartolas en PDF, revisa los movimientos y súbelos a Chipax sin duplicar lo que ya está.",
-              url: `${IND}/chipax`,
-              tipo: "carga",
-              icono: "Upload",
-            },
-            {
-              slug: "clasificacion",
-              titulo: "Clasificación",
-              descripcion:
-                "Lo que falta por clasificar en Chipax, mes a mes, para elegir la cuenta contable de cada documento.",
-              url: `${IND}/clasificacion`,
-              tipo: "registro",
-              icono: "Tags",
-            },
-          ],
-        },
-        {
-          slug: "facturacion",
-          titulo: "Seguimiento de Facturación",
-          descripcion:
-            "Matriz mensual por cliente y servicio, con histórico desde 2021 y edición en línea.",
-          url: "https://facturacion.despapeliza.portalcenade.cl",
-          tipo: "app",
-          icono: "FileSpreadsheet",
-        },
-        {
-          slug: "cartolas",
-          titulo: "Cartolas Tarjeta de Crédito",
-          descripcion:
-            "Convierte el estado de cuenta TC en PDF al formato de carga genérica, validado y listo para importar.",
-          url: "https://cartolas.despapeliza.portalcenade.cl",
-          tipo: "app",
-          icono: "CreditCard",
         },
       ],
     },

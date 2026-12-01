@@ -21,9 +21,9 @@ export type Nodo = {
   slug: string;
   /**
    * Agrupa en pantalla pero no participa de la rama de permiso. Es el caso de
-   * las áreas de la empresa en el portal de Despapeliza: "Finanzas" ordena la
-   * vista, pero el permiso de lo que cuelga sigue siendo `facturacion`, no
-   * `finanzas.facturacion`. Un grupo nunca tiene url.
+   * las áreas de la empresa en el portal de Despapeliza: "Dirección" ordena la
+   * vista, pero el permiso de lo que cuelga sigue siendo `pe2026`, no
+   * `direccion.pe2026`. Un grupo nunca tiene url.
    */
   grupo?: boolean;
   titulo: string;
@@ -39,8 +39,8 @@ export type Nodo = {
    * Cómo se llama la pantalla propia del nodo cuando además tiene hijos.
    *
    * Un nodo con hijos solo despliega: su título deja de navegar. Si su `url`
-   * es una pantalla de verdad —la tabla de Productos en proceso, el resumen de
-   * Indicadores Financieros— hay que ofrecerla igual, o se vuelve inalcanzable
+   * es una pantalla de verdad —la tabla de Productos en proceso— hay que
+   * ofrecerla igual, o se vuelve inalcanzable
    * desde el portal. Se pinta como primera fila del desplegable con este
    * nombre. Los hubs que solo listan lo que ya se ve no llevan `url` y por eso
    * no aparecen acá.
