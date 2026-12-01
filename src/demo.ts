@@ -8,6 +8,38 @@ export const DEMO: Catalogo = {
   nombre: "Demo",
   nodos: [
     {
+      slug: "vmb-licitaciones",
+      titulo: "VMB · Seguimiento de licitaciones",
+      descripcion: "Radar de oportunidades, evaluación para ofertar, ofertas por etapa, hitos y resultados frente a la competencia.",
+      url: "https://vmb.demo.portalcenade.cl/#radar",
+      tipo: "app",
+      icono: "FolderKanban",
+    },
+    {
+      slug: "vmb-indicadores",
+      titulo: "VMB · Panel de indicadores",
+      descripcion: "Cartera de ofertas, adjudicación, margen, horas, utilización, cartera contratada y acuerdos de directorio.",
+      url: "https://vmb.demo.portalcenade.cl/#indicadores",
+      tipo: "tablero",
+      icono: "BarChart3",
+    },
+    {
+      slug: "vmb-marca",
+      titulo: "VMB · Posicionamiento de marca",
+      descripcion: "Menciones frente a otras oficinas, LinkedIn, sitio web, búsqueda, prensa y eventos.",
+      url: "https://vmb.demo.portalcenade.cl/#marca",
+      tipo: "tablero",
+      icono: "TrendingUp",
+    },
+    {
+      slug: "vmb-proyectos",
+      titulo: "VMB · Horas y capacidad",
+      descripcion: "Horas presupuestadas y reales, margen por proyecto y carga futura por equipo.",
+      url: "https://vmb.demo.portalcenade.cl/#proyectos",
+      tipo: "tablero",
+      icono: "Activity",
+    },
+    {
       slug: "indicadores",
       titulo: "Indicadores de Gestión",
       descripcion:
@@ -19,22 +51,6 @@ export const DEMO: Catalogo = {
       hijos: [
         { slug: "finanzas", titulo: "Finanzas", descripcion: "EERR, balance y flujo de caja.", url: `${IND}/finanzas`, tipo: "tablero", icono: "Wallet" },
         { slug: "operaciones", titulo: "Operaciones", descripcion: "Productividad y operaciones.", url: `${IND}/operaciones`, tipo: "tablero", icono: "Settings2" },
-      ],
-    },
-    {
-      slug: "vmb",
-      titulo: "VMB Ingeniería Estructural",
-      descripcion:
-        "Plataforma de gestión: seguimiento de licitaciones, panel de indicadores, horas y capacidad por proyecto, y posicionamiento de marca.",
-      url: "https://vmb.demo.portalcenade.cl",
-      principal: "Panel de indicadores",
-      tipo: "app",
-      icono: "Building2",
-      hijos: [
-        { slug: "vmb-licitaciones", titulo: "Seguimiento de licitaciones", descripcion: "Radar de oportunidades, ofertas por etapa, hitos y resultados frente a la competencia.", url: "https://vmb.demo.portalcenade.cl/#radar", tipo: "app", icono: "FolderKanban" },
-        { slug: "vmb-indicadores", titulo: "Panel de indicadores", descripcion: "Cartera de ofertas, adjudicación, margen, horas, utilización y acuerdos de directorio.", url: "https://vmb.demo.portalcenade.cl/#indicadores", tipo: "tablero", icono: "BarChart3" },
-        { slug: "vmb-proyectos", titulo: "Horas y capacidad", descripcion: "Horas presupuestadas y reales, margen por proyecto y carga futura por equipo.", url: "https://vmb.demo.portalcenade.cl/#proyectos", tipo: "tablero", icono: "Activity" },
-        { slug: "vmb-marca", titulo: "Posicionamiento de marca", descripcion: "Menciones frente a otras oficinas, LinkedIn, sitio web, búsqueda y prensa.", url: "https://vmb.demo.portalcenade.cl/#marca", tipo: "tablero", icono: "TrendingUp" },
       ],
     },
     {
