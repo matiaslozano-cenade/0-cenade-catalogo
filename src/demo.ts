@@ -39,7 +39,7 @@ export const DEMO: Catalogo = {
     },
     {
       slug: "erp",
-      titulo: "ERP Comercial VMP",
+      titulo: "ERP Comercial VMB",
       descripcion:
         "CRM sincronizado con Zoho e indicadores en vivo, junto a marketing consolidado: campañas, sitio web, SEO y redes, de la campaña a la venta.",
       url: "https://erp.demo.portalcenade.cl",
