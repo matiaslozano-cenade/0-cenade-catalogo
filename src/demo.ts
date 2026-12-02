@@ -71,7 +71,7 @@ export const DEMO: Catalogo = {
     },
     {
       slug: "scada",
-      titulo: "Centro de control SCADA",
+      titulo: "Centro de control",
       descripcion: "Monitoreo eléctrico en vivo, alarmas, mantenimiento, EERR por proyecto y turnos 24/7.",
       url: "https://scada.demo.portalcenade.cl",
       tipo: "app",
