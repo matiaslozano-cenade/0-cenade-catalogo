@@ -97,6 +97,15 @@ export const MARDONES: Catalogo = {
           tipo: "app",
           icono: "ClipboardList",
         },
+        {
+          slug: "analiticaweb",
+          titulo: "Analítica web",
+          descripcion:
+            "Visitas, posicionamiento en Google y revisión SEO diaria de mardonesrc.cl y espacio-inmobiliario.cl.",
+          url: "https://analiticaweb.mardones.portalcenade.cl",
+          tipo: "app",
+          icono: "Globe",
+        },
       ],
     },
     {
