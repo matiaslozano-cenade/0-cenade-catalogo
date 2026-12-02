@@ -62,6 +62,16 @@ export const MARDONES: Catalogo = {
           icono: "Globe",
         },
         {
+          // Mismo panel que en Renta Comercial (pedido de Matías 2026-12-02).
+          slug: "arriendos",
+          titulo: "Indicadores",
+          descripcion:
+            "Ocupación, contratos, facturación, recaudación y morosidad, leídos de la plataforma Beheed y actualizados cada 15 minutos.",
+          url: "https://indicadores.mardones.portalcenade.cl",
+          tipo: "app",
+          icono: "Building2",
+        },
+        {
           slug: "pe",
           titulo: "Plan Estratégico 2026", descripcion: "Seguimiento del PE 2026 de Espacio Inmobiliario: 4 pilares, 31 acciones con avance, responsables y notas.",
           url: "https://peespi.mardones.portalcenade.cl",
