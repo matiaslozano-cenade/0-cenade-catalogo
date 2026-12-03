@@ -61,37 +61,72 @@ export const OMAMET: Catalogo = {
       slug: "comercial",
       titulo: "Comercial",
       descripcion:
-        "ERP Comercial: oportunidades (cotizaciones para el cliente e internas) y notas de venta, directas o desde una cotización, como en el Gestión CRM.",
+        "ERP Comercial: cotizaciones (para el cliente e internas), lista de productos, notas de venta, empresas y contactos, como en el Gestión CRM.",
       url: "https://comercial.omamet.portalcenade.cl/",
       directo: true,
       tipo: "app",
       icono: "HeartHandshake",
       hijos: [
+        // Pedido de Matías (2026-12-03): cinco íconos, todos con crear y consultar.
         {
           slug: "oportunidades",
           titulo: "Cotizaciones y oportunidades",
           url: "https://comercial.omamet.portalcenade.cl/oportunidades",
+          principal: "Consultar cotizaciones",
           descripcion: "Cotizaciones a clientes: ficha, documento para el cliente e interno, y paso a nota de venta.",
           tipo: "app",
           icono: "HeartHandshake",
+          hijos: [
+            { slug: "nueva", titulo: "Crear cotización", url: "https://comercial.omamet.portalcenade.cl/oportunidades/nueva", tipo: "app" },
+          ],
         },
         {
-          // Pedido de Matías (2026-12-03): crear productos con código, kilos,
-          // precio de lista, aleación y base, y crear más bases.
           slug: "productos",
           titulo: "Lista de productos",
           url: "https://comercial.omamet.portalcenade.cl/productos",
+          principal: "Consultar productos",
           descripcion: "Productos con código, kilos, precio de lista, aleación y base (fierro, aluminio…), con bases editables.",
           tipo: "app",
           icono: "Package",
+          hijos: [
+            { slug: "nuevo", titulo: "Crear producto", url: "https://comercial.omamet.portalcenade.cl/productos/nuevo", tipo: "app" },
+          ],
         },
         {
           slug: "notas-venta",
           titulo: "Notas de Venta",
           url: "https://comercial.omamet.portalcenade.cl/notas-venta",
+          principal: "Consultar notas de venta",
           descripcion: "Notas de venta directas o desde una cotización, con su orden de compra.",
           tipo: "app",
           icono: "ShoppingCart",
+          hijos: [
+            { slug: "nueva", titulo: "Crear nota de venta", url: "https://comercial.omamet.portalcenade.cl/notas-venta/nueva", tipo: "app" },
+          ],
+        },
+        {
+          slug: "empresas",
+          titulo: "Empresas",
+          url: "https://comercial.omamet.portalcenade.cl/empresas",
+          principal: "Consultar empresas",
+          descripcion: "Clientes con RUT, giro, dirección, ejecutivo y condición de pago, con sus contactos, cotizaciones y notas de venta.",
+          tipo: "app",
+          icono: "Building2",
+          hijos: [
+            { slug: "nueva", titulo: "Crear empresa", url: "https://comercial.omamet.portalcenade.cl/empresas/nueva", tipo: "app" },
+          ],
+        },
+        {
+          slug: "contactos",
+          titulo: "Contactos",
+          url: "https://comercial.omamet.portalcenade.cl/contactos",
+          principal: "Consultar contactos",
+          descripcion: "Contactos de cada empresa (una empresa puede tener muchos): cargo, celular, teléfono y correo.",
+          tipo: "app",
+          icono: "Users",
+          hijos: [
+            { slug: "nuevo", titulo: "Crear contacto", url: "https://comercial.omamet.portalcenade.cl/contactos/nuevo", tipo: "app" },
+          ],
         },
       ],
     },
