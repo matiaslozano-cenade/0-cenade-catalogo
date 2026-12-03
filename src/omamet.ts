@@ -69,11 +69,21 @@ export const OMAMET: Catalogo = {
       hijos: [
         {
           slug: "oportunidades",
-          titulo: "Oportunidades",
+          titulo: "Cotizaciones y oportunidades",
           url: "https://comercial.omamet.portalcenade.cl/oportunidades",
           descripcion: "Cotizaciones a clientes: ficha, documento para el cliente e interno, y paso a nota de venta.",
           tipo: "app",
           icono: "HeartHandshake",
+        },
+        {
+          // Pedido de Matías (2026-12-03): crear productos con código, kilos,
+          // precio de lista, aleación y base, y crear más bases.
+          slug: "productos",
+          titulo: "Lista de productos",
+          url: "https://comercial.omamet.portalcenade.cl/productos",
+          descripcion: "Productos con código, kilos, precio de lista, aleación y base (fierro, aluminio…), con bases editables.",
+          tipo: "app",
+          icono: "Package",
         },
         {
           slug: "notas-venta",
