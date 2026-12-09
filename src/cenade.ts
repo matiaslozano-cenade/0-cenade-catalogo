@@ -38,6 +38,15 @@ export const CENADE: Catalogo = {
       icono: "Target",
     },
     {
+      slug: "campanas",
+      titulo: "Campañas de correo",
+      descripcion:
+        "Secuencias de correos enviadas desde las casillas de los socios, que se detienen solas cuando el contacto responde.",
+      url: "https://campanas.cenade.portalcenade.cl",
+      tipo: "app",
+      icono: "Send",
+    },
+    {
       slug: "cenadleads",
       titulo: "Cenadleads",
       descripcion:

@@ -6,7 +6,7 @@ import {
   FolderKanban, GanttChartSquare, Gavel, GitBranch, Globe, GraduationCap,
   HeartHandshake, Landmark, Layers, LifeBuoy, ListChecks, Megaphone, Mic,
   Monitor, MousePointerClick, Network, Package, PackageSearch, Presentation,
-  Printer, Receipt, Ruler, Settings2, ShieldAlert, ShieldCheck, ShoppingCart,
+  Printer, Receipt, Ruler, Send, Settings2, ShieldAlert, ShieldCheck, ShoppingCart,
   Sprout, Store, Tags, Target, Ticket, Timer, TrendingUp,
   Truck, Upload, Users, Wallet, Wrench,
   LayoutGrid,
@@ -25,7 +25,7 @@ const MAPA: Record<string, ComponentType<{ className?: string }>> = {
   FolderKanban, GanttChartSquare, Gavel, GitBranch, Globe, GraduationCap,
   HeartHandshake, Landmark, Layers, LifeBuoy, ListChecks, Megaphone, Mic,
   Monitor, MousePointerClick, Network, Package, PackageSearch, Presentation,
-  Printer, Receipt, Ruler, Settings2, ShieldAlert, ShieldCheck, ShoppingCart,
+  Printer, Receipt, Ruler, Send, Settings2, ShieldAlert, ShieldCheck, ShoppingCart,
   Sprout, Store, Tags, Target, Ticket, Timer, TrendingUp,
   Truck, Upload, Users, Wallet, Wrench,
 };
