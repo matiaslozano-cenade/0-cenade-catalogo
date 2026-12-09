@@ -41,5 +41,14 @@ export const HIDROGISTICA: Catalogo = {
       tipo: "app",
       icono: "GitBranch",
     },
+    {
+      slug: "inventario",
+      titulo: "Inventario de clientes",
+      descripcion:
+        "Entradas, salidas, traslados y ajustes del inventario que Hidrogistica guarda para sus clientes de operación logística. Stock por producto y ubicación, kardex con guía de despacho y descarga a Excel.",
+      url: "https://inventario.hidrogistica.portalcenade.cl",
+      tipo: "app",
+      icono: "PackageSearch",
+    },
   ],
 };
